@@ -6,9 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description" content="Numaya Kurangi - Applied Data Science undergraduate interested in Data Analytics, Business Intelligence, Data Science and Microsoft technologies.">
-
-    <meta name="keywords" content="Numaya Kurangi, Data Analytics, Business Intelligence, Data Science, Python, SQL, Power BI, Microsoft Fabric">
-
     <meta name="author" content="Numaya Kurangi">
 
     <title>Numaya Kurangi | Data Analytics Portfolio</title>
@@ -62,10 +59,6 @@
             max-width: 100%;
         }
 
-        button {
-            font: inherit;
-        }
-
         .container {
             width: min(1160px, 90%);
             margin: auto;
@@ -77,7 +70,7 @@
             position: sticky;
             top: 0;
             z-index: 1000;
-            background: rgba(8,13,25,0.88);
+            background: rgba(8,13,25,0.92);
             backdrop-filter: blur(18px);
             border-bottom: 1px solid var(--border);
         }
@@ -104,13 +97,13 @@
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 25px;
+            gap: 22px;
             list-style: none;
         }
 
         .nav-links a {
             color: var(--muted);
-            font-size: 0.88rem;
+            font-size: 0.87rem;
             font-weight: 600;
             transition: 0.25s;
         }
@@ -278,19 +271,6 @@
             border: 1px solid var(--border);
             background: linear-gradient(145deg, #172740, #0d1729);
             box-shadow: var(--shadow);
-            position: relative;
-        }
-
-        .hero-card::before {
-            content: "";
-            position: absolute;
-            inset: 0;
-            border-radius: 24px;
-            padding: 1px;
-            background: linear-gradient(140deg, rgba(101,230,224,0.35), transparent, rgba(179,154,255,0.3));
-            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-            mask-composite: exclude;
-            pointer-events: none;
         }
 
         .profile-symbol {
@@ -409,10 +389,6 @@
             font-size: 0.94rem;
         }
 
-        .content-card p:last-child {
-            margin-bottom: 0;
-        }
-
         .facts {
             display: grid;
             gap: 13px;
@@ -505,7 +481,6 @@
             border: 1px solid var(--border);
             background: linear-gradient(145deg, var(--surface), var(--background-light));
             position: relative;
-            overflow: hidden;
         }
 
         .experience-card::before {
@@ -574,20 +549,6 @@
             height: 235px;
             object-fit: cover;
             background: #101d31;
-            border-bottom: 1px solid var(--border);
-        }
-
-        .project-placeholder {
-            height: 235px;
-            display: grid;
-            place-items: center;
-            background:
-                radial-gradient(circle at 30% 30%, rgba(101,230,224,0.15), transparent 40%),
-                linear-gradient(135deg, #142a43, #10182e);
-            color: var(--primary);
-            font-family: "Space Grotesk", sans-serif;
-            font-size: 2.5rem;
-            font-weight: 700;
             border-bottom: 1px solid var(--border);
         }
 
@@ -982,12 +943,16 @@ if (window.location.hash) {
 window.scrollTo(0, 0);
 </script>
 
+<!-- NAVIGATION -->
+
 <header class="navbar">
     <div class="container nav-content">
 
         <a href="#home" class="logo">NUMAYA<span>.</span></a>
 
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
             ☰
         </button>
 
@@ -999,6 +964,7 @@ window.scrollTo(0, 0);
             <li><a href="#projects">Projects</a></li>
             <li><a href="#achievements">Achievements</a></li>
             <li><a href="#education">Education</a></li>
+            <li><a href="#leadership">Leadership</a></li>
             <li><a href="#contact" class="nav-contact">Contact</a></li>
         </ul>
 
@@ -1028,10 +994,11 @@ window.scrollTo(0, 0);
                 </h2>
 
                 <p class="hero-description">
-                    I am an undergraduate at General Sir John Kotelawala Defence University,
-                    pursuing a BSc in Applied Data Science and Communication. I am interested
-                    in transforming data into meaningful insights through Data Analytics,
-                    Business Intelligence and emerging technologies.
+                    I am an undergraduate at General Sir John Kotelawala Defence
+                    University, pursuing a BSc in Applied Data Science and
+                    Communication. I am interested in transforming data into
+                    meaningful insights through Data Analytics, Business
+                    Intelligence and emerging technologies.
                 </p>
 
                 <div class="button-group">
@@ -1090,7 +1057,6 @@ window.scrollTo(0, 0);
                 </div>
 
             </div>
-
         </div>
     </section>
 
@@ -1101,12 +1067,14 @@ window.scrollTo(0, 0);
 
             <div class="section-heading reveal">
                 <div class="section-label">Discover my journey</div>
+
                 <h2 class="section-title">
                     About <span class="gradient-text">Me</span>
                 </h2>
+
                 <p class="section-description">
-                    A little about my academic journey, interests and the direction
-                    I am working towards.
+                    A little about my academic journey, interests and
+                    the direction I am working towards.
                 </p>
             </div>
 
@@ -1117,29 +1085,30 @@ window.scrollTo(0, 0);
                     <h3>Turning Curiosity Into Insights</h3>
 
                     <p>
-                        I am currently an undergraduate pursuing a BSc in Applied
-                        Data Science and Communication at General Sir John Kotelawala
-                        Defence University.
+                        I am currently an undergraduate pursuing a BSc in
+                        Applied Data Science and Communication at General
+                        Sir John Kotelawala Defence University.
                     </p>
 
                     <p>
                         My academic journey has introduced me to programming,
-                        databases, statistics, data analysis and business intelligence.
-                        I enjoy exploring how data can help identify patterns,
-                        understand business performance and support informed decisions.
+                        databases, statistics, data analysis and business
+                        intelligence. I enjoy exploring how data can help
+                        identify patterns, understand business performance
+                        and support informed decisions.
                     </p>
 
                     <p>
                         I have worked with Python, SQL, R and Microsoft Power BI
-                        through academic learning and practical projects. I am also
-                        expanding my knowledge of Microsoft Fabric, Azure, AI and
-                        other emerging technologies.
+                        through academic learning and practical projects.
+                        I am also expanding my knowledge of Microsoft Fabric,
+                        Azure, AI and other emerging technologies.
                     </p>
 
                     <p>
-                        My goal is to continue developing my analytical and technical
-                        capabilities while gaining practical experience in the
-                        technology and data industry.
+                        My goal is to continue developing my analytical and
+                        technical capabilities while gaining practical
+                        experience in the technology and data industry.
                     </p>
 
                 </div>
@@ -1184,9 +1153,11 @@ window.scrollTo(0, 0);
 
             <div class="section-heading reveal">
                 <div class="section-label">My technical toolkit</div>
+
                 <h2 class="section-title">
                     Skills & <span class="gradient-text">Technologies</span>
                 </h2>
+
                 <p class="section-description">
                     Technologies and analytical skills developed through
                     university coursework, learning activities and projects.
@@ -1297,12 +1268,14 @@ window.scrollTo(0, 0);
 
             <div class="section-heading reveal">
                 <div class="section-label">Practical exposure</div>
+
                 <h2 class="section-title">
                     Experience & <span class="gradient-text">Learning</span>
                 </h2>
+
                 <p class="section-description">
-                    Developing an understanding of business operations through
-                    practical workplace exposure.
+                    Developing an understanding of business operations
+                    through practical workplace exposure.
                 </p>
             </div>
 
@@ -1315,8 +1288,8 @@ window.scrollTo(0, 0);
                 </div>
 
                 <p>
-                    Gained practical exposure to production and sales operations
-                    within a clothing manufacturing business.
+                    Gained practical exposure to production and sales
+                    operations within a clothing manufacturing business.
                 </p>
 
                 <ul class="experience-list">
@@ -1352,13 +1325,14 @@ window.scrollTo(0, 0);
 
             <div class="section-heading reveal">
                 <div class="section-label">What I have worked on</div>
+
                 <h2 class="section-title">
                     Featured <span class="gradient-text">Projects</span>
                 </h2>
+
                 <p class="section-description">
-                    Selected academic and practical projects demonstrating
-                    my interest in data analytics, business intelligence
-                    and business-focused solutions.
+                    Practical applications of data analysis, business
+                    intelligence and analytical problem-solving.
                 </p>
             </div>
 
@@ -1377,24 +1351,23 @@ window.scrollTo(0, 0);
 
                     <div class="project-content">
 
-                        <div class="project-type">
-                            Business Intelligence · Data Analysis
-                        </div>
+                        <div class="project-type">PROJECT 01</div>
 
                         <h3>Microsoft Azure Incident Analysis</h3>
 
                         <p>
-                            Developed a dashboard-oriented analysis of an
-                            Azure Storage incident, examining incident
-                            information, technical findings, recovery timelines
-                            and recovery performance.
+                            Developed an interactive Power BI dashboard to
+                            analyze a Microsoft Azure Storage incident reported
+                            across multiple regions during December 2026.
+                            Explored incident impact, technical findings,
+                            recovery timelines and recovery performance.
                         </p>
 
                         <div class="project-tools">
-                            <span>Python</span>
-                            <span>Excel</span>
                             <span>Power BI</span>
+                            <span>Python</span>
                             <span>Data Analysis</span>
+                            <span>Azure</span>
                         </div>
 
                     </div>
@@ -1413,57 +1386,56 @@ window.scrollTo(0, 0);
 
                     <div class="project-content">
 
-                        <div class="project-type">
-                            Business Innovation · Team Project
-                        </div>
+                        <div class="project-type">PROJECT 02</div>
 
                         <h3>Market Pricing Evaluation Tool</h3>
 
                         <p>
-                            A collaborative project developed as part of the
-                            Startup Today competition organised by the KDU
-                            Entrepreneurship Club. The team explored a tool
-                            for evaluating market prices across categories
-                            such as vehicles, electrical equipment and land.
+                            A collaborative Startup Today competition project
+                            organized by the KDU Entrepreneurship Club.
+                            Our team explored a market pricing evaluation
+                            tool for vehicles, electrical equipment and land,
+                            with potential to expand into other markets.
                         </p>
 
                         <div class="project-tools">
                             <span>Business Analysis</span>
                             <span>Market Research</span>
-                            <span>Team Collaboration</span>
+                            <span>Team Project</span>
                         </div>
 
                     </div>
                 </article>
 
-                <!-- PROJECT 3 -->
+                <!-- PROJECT 3: UPDATED IMAGE -->
 
                 <article class="project-card reveal">
 
-                    <div class="project-placeholder">
-                        DATA ↗
-                    </div>
+                    <img
+                        class="project-image"
+                        src="assets/images/clothing-manufacturing.jpg"
+                        alt="Clothing store and apparel display"
+                        loading="lazy"
+                    >
 
                     <div class="project-content">
 
-                        <div class="project-type">
-                            Data Analytics · Business Intelligence
-                        </div>
+                        <div class="project-type">PROJECT 03</div>
 
                         <h3>Clothing Manufacturing Data Analysis</h3>
 
                         <p>
-                            Explored manufacturing performance using production
-                            indicators such as total loading, good output,
-                            damaged and missing percentages, performance scores
-                            and plant rankings.
+                            An analytical project exploring manufacturing
+                            performance, production loading, good production
+                            percentages, damaged and missing items,
+                            performance scores and plant rankings.
                         </p>
 
                         <div class="project-tools">
                             <span>Python</span>
                             <span>SQL</span>
                             <span>Power BI</span>
-                            <span>KPIs</span>
+                            <span>Business Intelligence</span>
                         </div>
 
                     </div>
@@ -1480,9 +1452,11 @@ window.scrollTo(0, 0);
 
             <div class="section-heading reveal">
                 <div class="section-label">Continuous development</div>
+
                 <h2 class="section-title">
                     Learning & <span class="gradient-text">Achievements</span>
                 </h2>
+
                 <p class="section-description">
                     Selected Microsoft Power Up learning achievements
                     and technology-related learning activities.
@@ -1492,12 +1466,11 @@ window.scrollTo(0, 0);
             <div class="badge-grid">
 
                 <article class="badge-card reveal">
-                    <img
-                        class="badge-image"
-                        src="assets/images/agents-level-1.png"
-                        alt="Intro to Agents Level 1 badge"
-                        loading="lazy"
-                    >
+                    <img class="badge-image"
+                         src="assets/images/agents-level-1.png"
+                         alt="Intro to Agents Level 1 badge"
+                         loading="lazy">
+
                     <div class="badge-content">
                         <h3>Intro to Agents</h3>
                         <p>Level 1 · Microsoft Power Up learning achievement</p>
@@ -1505,12 +1478,11 @@ window.scrollTo(0, 0);
                 </article>
 
                 <article class="badge-card reveal">
-                    <img
-                        class="badge-image"
-                        src="assets/images/agents-level-2.png"
-                        alt="Agents in Action Level 2 badge"
-                        loading="lazy"
-                    >
+                    <img class="badge-image"
+                         src="assets/images/agents-level-2.png"
+                         alt="Agents in Action Level 2 badge"
+                         loading="lazy">
+
                     <div class="badge-content">
                         <h3>Agents in Action</h3>
                         <p>Level 2 · Microsoft Power Up learning achievement</p>
@@ -1518,12 +1490,11 @@ window.scrollTo(0, 0);
                 </article>
 
                 <article class="badge-card reveal">
-                    <img
-                        class="badge-image"
-                        src="assets/images/agents-level-3.png"
-                        alt="Agents Deep Dive Level 3 badge"
-                        loading="lazy"
-                    >
+                    <img class="badge-image"
+                         src="assets/images/agents-level-3.png"
+                         alt="Agents Deep Dive Level 3 badge"
+                         loading="lazy">
+
                     <div class="badge-content">
                         <h3>Agents Deep Dive</h3>
                         <p>Level 3 · Microsoft Power Up learning achievement</p>
@@ -1531,12 +1502,11 @@ window.scrollTo(0, 0);
                 </article>
 
                 <article class="badge-card reveal">
-                    <img
-                        class="badge-image"
-                        src="assets/images/plan-designer-level-1.png"
-                        alt="Plan Designer Fundamentals Level 1 badge"
-                        loading="lazy"
-                    >
+                    <img class="badge-image"
+                         src="assets/images/plan-designer-level-1.png"
+                         alt="Plan Designer Fundamentals Level 1 badge"
+                         loading="lazy">
+
                     <div class="badge-content">
                         <h3>Plan Designer Fundamentals</h3>
                         <p>Level 1 · Microsoft Power Up learning achievement</p>
@@ -1544,12 +1514,11 @@ window.scrollTo(0, 0);
                 </article>
 
                 <article class="badge-card reveal">
-                    <img
-                        class="badge-image"
-                        src="assets/images/plan-designer-level-2.png"
-                        alt="Plan Designer Applied Skills Level 2 badge"
-                        loading="lazy"
-                    >
+                    <img class="badge-image"
+                         src="assets/images/plan-designer-level-2.png"
+                         alt="Plan Designer Applied Skills Level 2 badge"
+                         loading="lazy">
+
                     <div class="badge-content">
                         <h3>Plan Designer Applied Skills</h3>
                         <p>Level 2 · Microsoft Power Up learning achievement</p>
@@ -1602,6 +1571,7 @@ window.scrollTo(0, 0);
 
             <div class="section-heading reveal">
                 <div class="section-label">My academic background</div>
+
                 <h2 class="section-title">
                     Education & <span class="gradient-text">Qualifications</span>
                 </h2>
@@ -1611,7 +1581,9 @@ window.scrollTo(0, 0);
 
                 <div class="education-item reveal">
                     <div class="education-type">Undergraduate Degree</div>
+
                     <h3>BSc in Applied Data Science and Communication</h3>
+
                     <p>
                         General Sir John Kotelawala Defence University
                         · Expected Graduation: 2028
@@ -1620,13 +1592,17 @@ window.scrollTo(0, 0);
 
                 <div class="education-item reveal">
                     <div class="education-type">Vocational Qualification</div>
+
                     <h3>NVQ Level 4 in Information and Communication Technology</h3>
+
                     <p>National Vocational Qualification</p>
                 </div>
 
                 <div class="education-item reveal">
                     <div class="education-type">School Education</div>
+
                     <h3>Rathnavali Balika Vidyalaya, Gampaha</h3>
+
                     <p>2016 – 2023</p>
                 </div>
 
@@ -1641,9 +1617,11 @@ window.scrollTo(0, 0);
 
             <div class="section-heading reveal">
                 <div class="section-label">Beyond academics</div>
+
                 <h2 class="section-title">
                     Leadership & <span class="gradient-text">Activities</span>
                 </h2>
+
                 <p class="section-description">
                     Leadership and communication experiences that
                     contributed to my personal development.
@@ -1654,6 +1632,7 @@ window.scrollTo(0, 0);
 
                 <div class="leadership-card reveal">
                     <h3>Senior Prefect</h3>
+
                     <p>
                         Rathnavali Balika Vidyalaya — developed leadership,
                         responsibility, teamwork and coordination skills.
@@ -1662,9 +1641,10 @@ window.scrollTo(0, 0);
 
                 <div class="leadership-card reveal">
                     <h3>President – School Media Unit</h3>
+
                     <p>
-                        Developed communication, coordination and
-                        teamwork skills through school media activities.
+                        Developed communication, coordination and teamwork
+                        skills through school media activities.
                     </p>
                 </div>
 
@@ -1682,7 +1662,8 @@ window.scrollTo(0, 0);
                 <div class="section-label">Let's connect</div>
 
                 <h2>
-                    Let's Create Something <span class="gradient-text">Meaningful.</span>
+                    Let's Create Something
+                    <span class="gradient-text">Meaningful.</span>
                 </h2>
 
                 <p>
@@ -1693,29 +1674,23 @@ window.scrollTo(0, 0);
 
                 <div class="button-group">
 
-                    <a
-                        href="mailto:numayakurangi123@gmail.com"
-                        class="btn btn-primary"
-                    >
+                    <a href="mailto:numayakurangi123@gmail.com"
+                       class="btn btn-primary">
                         ✉ Email Me
                     </a>
 
-                    <!-- Replace the LinkedIn link with your actual profile URL -->
-                    <a
-                        href="https://www.linkedin.com/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn btn-outline"
-                    >
+                    <!-- Replace with your actual LinkedIn profile URL -->
+                    <a href="https://www.linkedin.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-outline">
                         LinkedIn ↗
                     </a>
 
-                    <a
-                        href="https://github.com/numayakurangi123-cmd"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn btn-outline"
-                    >
+                    <a href="https://github.com/numayakurangi123-cmd"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-outline">
                         GitHub ↗
                     </a>
 
@@ -1736,6 +1711,8 @@ window.scrollTo(0, 0);
         <span>Data Analytics · Business Intelligence · Data Science</span>
     </div>
 </footer>
+
+<!-- JAVASCRIPT -->
 
 <script>
     // Mobile navigation
