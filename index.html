@@ -5,13 +5,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>A.H. Numaya Kurangi | Data Analytics Portfolio</title>
+<title>Numaya Kurangi | Data Analytics Portfolio</title>
 
-<meta name="description" content="Numaya Kurangi's professional portfolio showcasing Data Analytics, Business Intelligence, Power BI, Python, SQL, Microsoft Fabric and AI achievements.">
+<meta name="description" content="Numaya Kurangi - Applied Data Science undergraduate showcasing Data Analytics, Business Intelligence, Power BI, Python, SQL and AI achievements.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 <style>
@@ -19,7 +18,6 @@
 :root {
     --bg: #080d19;
     --panel: #101a2e;
-    --panel2: #14223a;
     --cyan: #51e0e8;
     --blue: #5b8cff;
     --violet: #a78bfa;
@@ -54,12 +52,12 @@ a {
 }
 
 section {
-    padding: 90px 0;
+    padding: 85px 0;
 }
 
 .section-title {
     text-align: center;
-    margin-bottom: 45px;
+    margin-bottom: 42px;
 }
 
 .section-title h2 {
@@ -75,15 +73,21 @@ section {
     color: var(--muted);
 }
 
+.gradient-text {
+    background: linear-gradient(90deg,var(--cyan),var(--blue),var(--violet));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
 /* NAVIGATION */
 
 nav {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(8,13,25,0.95);
-    backdrop-filter: blur(15px);
+    background: rgba(8,13,25,.96);
     border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(15px);
 }
 
 .nav-content {
@@ -101,14 +105,13 @@ nav {
 
 .nav-links {
     display: flex;
-    gap: 25px;
+    gap: 23px;
     list-style: none;
 }
 
 .nav-links a {
     color: var(--muted);
     font-size: 13px;
-    transition: 0.3s;
 }
 
 .nav-links a:hover {
@@ -122,8 +125,8 @@ nav {
     display: flex;
     align-items: center;
     background:
-    radial-gradient(circle at 80% 30%, rgba(81,224,232,0.12), transparent 35%),
-    radial-gradient(circle at 15% 80%, rgba(91,140,255,0.12), transparent 35%);
+    radial-gradient(circle at 80% 30%,rgba(81,224,232,.12),transparent 35%),
+    radial-gradient(circle at 15% 80%,rgba(91,140,255,.12),transparent 35%);
 }
 
 .hero-content {
@@ -141,21 +144,20 @@ nav {
 }
 
 .hero h1 {
-    font-size: clamp(38px, 6vw, 65px);
+    font-size: clamp(38px,6vw,65px);
     line-height: 1.15;
     margin-bottom: 20px;
 }
 
-.gradient-text {
-    background: linear-gradient(90deg,var(--cyan),var(--blue),var(--violet));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+.hero h2 {
+    font-size: 21px;
+    margin-bottom: 18px;
 }
 
 .hero p {
     max-width: 700px;
     color: var(--muted);
-    font-size: 17px;
+    font-size: 16px;
     margin-bottom: 30px;
 }
 
@@ -170,10 +172,14 @@ nav {
     border-radius: 8px;
     font-weight: 600;
     font-size: 14px;
-    transition: 0.3s;
     display: inline-flex;
     align-items: center;
     gap: 9px;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
 }
 
 .btn-primary {
@@ -186,30 +192,25 @@ nav {
     color: var(--cyan);
 }
 
-.btn:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 25px rgba(81,224,232,0.15);
-}
-
 /* ABOUT */
 
 .about-grid {
     display: grid;
     grid-template-columns: 1.3fr 1fr;
-    gap: 30px;
+    gap: 25px;
 }
 
 .card {
     background: var(--panel);
     border: 1px solid var(--border);
     border-radius: 15px;
-    padding: 28px;
-    transition: 0.3s;
+    padding: 27px;
+    transition: .3s;
 }
 
 .card:hover {
-    transform: translateY(-5px);
     border-color: var(--cyan);
+    transform: translateY(-4px);
 }
 
 .card p {
@@ -218,13 +219,13 @@ nav {
 }
 
 .info-item {
-    margin-bottom: 17px;
+    margin-bottom: 15px;
 }
 
 .info-item strong {
     color: var(--cyan);
     display: block;
-    font-size: 13px;
+    font-size: 12px;
 }
 
 /* SKILLS */
@@ -248,13 +249,9 @@ nav {
     margin-bottom: 15px;
 }
 
-.skill-card h3 {
-    margin-bottom: 10px;
-}
-
 .skill-card p {
-    font-size: 13px;
     color: var(--muted);
+    font-size: 13px;
 }
 
 /* PROJECTS */
@@ -262,7 +259,7 @@ nav {
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(2,1fr);
-    gap: 25px;
+    gap: 24px;
 }
 
 .project-card {
@@ -276,7 +273,7 @@ nav {
     width: 100%;
     height: 220px;
     object-fit: cover;
-    background: var(--panel2);
+    background: var(--panel);
 }
 
 .project-content {
@@ -297,7 +294,7 @@ nav {
 
 .tags span {
     padding: 5px 10px;
-    background: rgba(81,224,232,0.1);
+    background: rgba(81,224,232,.1);
     color: var(--cyan);
     border-radius: 5px;
     font-size: 11px;
@@ -316,11 +313,11 @@ nav {
     border: 1px solid var(--border);
     border-radius: 14px;
     overflow: hidden;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .achievement-card:hover {
-    transform: translateY(-6px);
+    transform: translateY(-5px);
     border-color: var(--cyan);
 }
 
@@ -338,7 +335,6 @@ nav {
 
 .achievement-content h3 {
     font-size: 15px;
-    margin-bottom: 7px;
 }
 
 .achievement-content p {
@@ -346,7 +342,7 @@ nav {
     font-size: 12px;
 }
 
-/* EDUCATION AND EXPERIENCE */
+/* EDUCATION */
 
 .timeline {
     max-width: 800px;
@@ -359,10 +355,6 @@ nav {
     padding: 24px;
     margin-bottom: 20px;
     border-radius: 8px;
-}
-
-.timeline-item h3 {
-    margin-bottom: 7px;
 }
 
 .timeline-item p {
@@ -385,24 +377,6 @@ nav {
     margin: 15px auto 25px;
 }
 
-.social-links {
-    display: flex;
-    justify-content: center;
-    gap: 22px;
-    margin-top: 30px;
-}
-
-.social-links a {
-    font-size: 25px;
-    color: var(--cyan);
-    transition: 0.3s;
-}
-
-.social-links a:hover {
-    color: var(--violet);
-    transform: translateY(-4px);
-}
-
 /* FOOTER */
 
 footer {
@@ -416,7 +390,6 @@ footer {
 /* RESPONSIVE */
 
 @media(max-width:850px) {
-
     .nav-content {
         flex-direction: column;
         padding: 15px;
@@ -435,14 +408,9 @@ footer {
         grid-template-columns: 1fr;
     }
 
-    .hero {
-        min-height: 75vh;
-    }
-
     section {
         padding: 65px 0;
     }
-
 }
 
 </style>
@@ -470,8 +438,7 @@ footer {
 </div>
 </nav>
 
-
-<!-- HERO SECTION -->
+<!-- HERO -->
 
 <section class="hero" id="home">
 
@@ -480,7 +447,6 @@ footer {
 <div class="hero-content">
 
 <div class="hero-label">
-<i class="fas fa-chart-line"></i>
 Data Analytics | Business Intelligence | Data Science
 </div>
 
@@ -488,12 +454,12 @@ Data Analytics | Business Intelligence | Data Science
 Hi, I'm <span class="gradient-text">Numaya Kurangi</span>
 </h1>
 
-<h2>Data Science Undergraduate | Aspiring Data Analyst</h2>
+<h2>Applied Data Science Undergraduate | Aspiring Data Analyst</h2>
 
 <p>
 I am an undergraduate at General Sir John Kotelawala Defence University,
-passionate about transforming data into meaningful insights and
-building solutions that support better business decisions.
+passionate about transforming data into meaningful insights and building
+solutions that support better business decisions.
 
 My interests include Data Analytics, Business Intelligence,
 Data Science, Microsoft Fabric and Artificial Intelligence.
@@ -503,7 +469,7 @@ Data Science, Microsoft Fabric and Artificial Intelligence.
 
 <a href="#projects" class="btn btn-primary">
 <i class="fas fa-laptop-code"></i>
-Explore My Work
+Explore My Projects
 </a>
 
 <a href="#contact" class="btn btn-outline">
@@ -516,7 +482,6 @@ Contact Me
 </div>
 </div>
 </section>
-
 
 <!-- ABOUT -->
 
@@ -533,33 +498,28 @@ Contact Me
 
 <div class="card">
 
-<h3>My Journey</h3>
-
-<br>
+<h3>My Journey</h3><br>
 
 <p>
 I am pursuing a BSc in Applied Data Science and Communication
 at General Sir John Kotelawala Defence University (KDU).
 
-I enjoy exploring datasets, identifying patterns,
-developing dashboards and communicating analytical findings.
+I enjoy exploring datasets, identifying patterns, developing dashboards
+and communicating analytical findings.
 
-I am continuously developing my technical capabilities
-through academic projects, professional learning
-and hands-on experience.
+I continuously develop my technical capabilities through academic
+projects, professional learning and practical experience.
 </p>
 
 </div>
 
 <div class="card">
 
-<h3>Quick Information</h3>
-
-<br>
+<h3>Quick Information</h3><br>
 
 <div class="info-item">
 <strong>EDUCATION</strong>
-BSc in Applied Data Science and Communication
+BSc Applied Data Science and Communication
 </div>
 
 <div class="info-item">
@@ -573,8 +533,8 @@ Data Analytics & Business Intelligence
 </div>
 
 <div class="info-item">
-<strong>LOCATION</strong>
-Sri Lanka
+<strong>GRADUATION</strong>
+Expected 2028
 </div>
 
 </div>
@@ -582,7 +542,6 @@ Sri Lanka
 </div>
 </div>
 </section>
-
 
 <!-- SKILLS -->
 
@@ -612,7 +571,7 @@ Sri Lanka
 <div class="skill-card">
 <i class="fas fa-chart-bar"></i>
 <h3>Power BI</h3>
-<p>Interactive dashboards, data visualization and business reporting.</p>
+<p>Interactive dashboards, visualization and business reporting.</p>
 </div>
 
 <div class="skill-card">
@@ -624,19 +583,18 @@ Sri Lanka
 <div class="skill-card">
 <i class="fas fa-brain"></i>
 <h3>Machine Learning</h3>
-<p>Academic exposure to machine learning concepts and predictive analytics.</p>
+<p>Academic exposure to machine learning concepts.</p>
 </div>
 
 <div class="skill-card">
 <i class="fab fa-microsoft"></i>
-<h3>Microsoft Fabric & Azure</h3>
-<p>Exploring modern data platforms, cloud technologies and AI solutions.</p>
+<h3>Microsoft Technologies</h3>
+<p>Microsoft Fabric, Azure and Power Platform learning.</p>
 </div>
 
 </div>
 </div>
 </section>
-
 
 <!-- PROJECTS -->
 
@@ -646,62 +604,59 @@ Sri Lanka
 
 <div class="section-title">
 <h2>Featured <span>Projects</span></h2>
-<p>Practical applications of data analytics and business intelligence.</p>
+<p>Practical applications of analytics and business intelligence.</p>
 </div>
 
 <div class="projects-grid">
 
 <div class="project-card">
 
-<img src="assets/images/azure-dashboard.png"
-alt="Azure Dashboard">
+<img src="assets/images/azure-dashboard.png" alt="Azure Incident Dashboard">
 
 <div class="project-content">
 
-<h3>Azure Incident Analysis</h3>
+<h3>Microsoft Azure Incident Analysis</h3>
 
 <p>
-An analytical project exploring Azure service incident
-information, technical analysis and recovery performance.
-The project focuses on understanding incident patterns
-and communicating recovery insights.
+Developed a Power BI dashboard to analyse a Microsoft Azure Storage
+incident reported across multiple regions during December 2026.
+
+Explored incident impact, technical findings, recovery timelines
+and recovery performance.
 </p>
 
 <div class="tags">
+<span>Power BI</span>
 <span>Python</span>
 <span>Data Analysis</span>
-<span>Visualization</span>
 <span>Azure</span>
 </div>
 
 </div>
 </div>
 
-
 <div class="project-card">
 
-<img src="assets/images/startup-today.jpg"
-alt="Startup Today">
+<img src="assets/images/startup-today.jpg" alt="Startup Today">
 
 <div class="project-content">
 
-<h3>Startup Today</h3>
+<h3>Market Pricing Evaluation Tool</h3>
 
 <p>
-An innovation and professional learning highlight
-reflecting my interest in technology, entrepreneurship
-and emerging digital opportunities.
+Collaborative Startup Today competition project.
+Our team explored a market pricing evaluation tool
+for vehicles, electrical equipment and land.
 </p>
 
 <div class="tags">
-<span>Technology</span>
-<span>Innovation</span>
-<span>Learning</span>
+<span>Business Analysis</span>
+<span>Market Research</span>
+<span>Team Project</span>
 </div>
 
 </div>
 </div>
-
 
 <div class="project-card">
 
@@ -710,12 +665,9 @@ and emerging digital opportunities.
 <h3>Clothing Manufacturing Data Analysis</h3>
 
 <p>
-A business intelligence project based on clothing
-manufacturing operations.
-
-The analysis explores plant performance, loading,
-good production percentages, damaged and missing
-percentages, performance scores and overall rankings.
+A business analytics project exploring manufacturing performance,
+production loading, good production percentages, damaged and missing
+percentages, performance scores and plant rankings.
 </p>
 
 <div class="tags">
@@ -728,35 +680,9 @@ percentages, performance scores and overall rankings.
 </div>
 </div>
 
-
-<div class="project-card">
-
-<img src="assets/images/azure-workshop.png"
-alt="Azure Workshop">
-
-<div class="project-content">
-
-<h3>Azure Workshop Learning</h3>
-
-<p>
-Professional learning experience focused on
-developing knowledge of Microsoft Azure
-and cloud technologies.
-</p>
-
-<div class="tags">
-<span>Microsoft Azure</span>
-<span>Cloud</span>
-<span>Professional Learning</span>
-</div>
-
-</div>
-</div>
-
 </div>
 </div>
 </section>
-
 
 <!-- ACHIEVEMENTS -->
 
@@ -765,101 +691,65 @@ and cloud technologies.
 <div class="container">
 
 <div class="section-title">
-
-<h2>Learning & <span>Achievements</span></h2>
-
-<p>
-Continuous learning, Microsoft technologies and professional development.
-</p>
-
+<h2>Microsoft Learning & <span>Achievements</span></h2>
+<p>Selected achievements from my professional learning journey.</p>
 </div>
 
 <div class="achievement-grid">
 
-
 <div class="achievement-card">
-
-<img src="assets/images/agents-level-1.png"
-alt="Agents Level 1 Badge">
-
+<img src="assets/images/agents-level-1.png" alt="Agents Level 1 Badge">
 <div class="achievement-content">
-<h3>AI Agents – Level 1</h3>
+<h3>Intro to Agents – Level 1</h3>
 <p>Microsoft Power Up learning achievement.</p>
 </div>
-
 </div>
 
-
 <div class="achievement-card">
-
-<img src="assets/images/agents-level-2.png"
-alt="Agents Level 2 Badge">
-
+<img src="assets/images/agents-level-2.png" alt="Agents Level 2 Badge">
 <div class="achievement-content">
-<h3>AI Agents – Level 2</h3>
+<h3>Agents in Action – Level 2</h3>
 <p>Microsoft Power Up learning achievement.</p>
 </div>
-
 </div>
 
-
 <div class="achievement-card">
-
-<img src="assets/images/agents-level-3.png"
-alt="Agents Level 3 Badge">
-
+<img src="assets/images/agents-level-3.png" alt="Agents Level 3 Badge">
 <div class="achievement-content">
-<h3>AI Agents – Level 3</h3>
+<h3>Agents Deep Dive – Level 3</h3>
 <p>Microsoft Power Up learning achievement.</p>
 </div>
-
 </div>
 
-
 <div class="achievement-card">
-
-<img src="assets/images/plan-designer-level-1.png"
-alt="Plan Designer Level 1">
-
+<img src="assets/images/plan-designer-level-1.png" alt="Plan Designer Level 1">
 <div class="achievement-content">
-<h3>Plan Designer – Level 1</h3>
+<h3>Plan Designer Fundamentals – Level 1</h3>
 <p>Microsoft Power Up learning achievement.</p>
 </div>
-
 </div>
 
-
 <div class="achievement-card">
-
-<img src="assets/images/plan-designer-level-2.png"
-alt="Plan Designer Level 2">
-
+<img src="assets/images/plan-designer-level-2.png" alt="Plan Designer Level 2">
 <div class="achievement-content">
-<h3>Plan Designer – Level 2</h3>
+<h3>Plan Designer Applied Skills – Level 2</h3>
 <p>Microsoft Power Up learning achievement.</p>
 </div>
-
 </div>
 
-
 <div class="achievement-card">
-
-<img src="assets/images/azure-workshop.png"
-alt="Azure Workshop Achievement">
-
+<img src="assets/images/azure-workshop.png" alt="Azure Workshop">
 <div class="achievement-content">
 <h3>Azure Workshop</h3>
-<p>Microsoft Azure learning and professional development.</p>
+<p>Microsoft Azure learning and development.</p>
 </div>
-
 </div>
 
 </div>
 </div>
 </section>
 
-
-<!-- EDUCATION & EXPERIENCE -->
+<!-- EDUCATION -->
 
 <section id="education">
 
@@ -873,61 +763,30 @@ alt="Azure Workshop Achievement">
 <div class="timeline">
 
 <div class="timeline-item">
-
-<h3>BSc in Applied Data Science and Communication</h3>
-
-<p>
-General Sir John Kotelawala Defence University (KDU)
-</p>
-
-<p>
-Undergraduate studies in data science, programming,
-statistics, business analytics and communication.
-</p>
-
+<h3>BSc Applied Data Science and Communication</h3>
+<p>General Sir John Kotelawala Defence University</p>
+<p>Undergraduate studies | Expected graduation 2028</p>
 </div>
 
-
 <div class="timeline-item">
-
-<h3>Clothing Manufacturing – Practical Experience</h3>
-
-<p>Elisha Clothing (Pvt) Ltd.</p>
-
-<p>
-Three-month practical work experience involving
-production and sales operations.
-</p>
-
+<h3>Production and Sales Experience</h3>
+<p>Elisha Clothing (Pvt.) Ltd.</p>
+<p>Three-month practical experience in production and sales operations.</p>
 </div>
 
-
 <div class="timeline-item">
-
-<h3>NVQ Level 4 – ICT</h3>
-
-<p>
-Professional qualification in Information and
-Communication Technology.
-</p>
-
+<h3>NVQ Level 4 – Information and Communication Technology</h3>
+<p>Vocational qualification.</p>
 </div>
 
-
 <div class="timeline-item">
-
 <h3>NVQ Level 4 – Media and Journalist Technician</h3>
-
-<p>
-Professional qualification in media and journalism.
-</p>
-
+<p>Vocational qualification.</p>
 </div>
 
 </div>
 </div>
 </section>
-
 
 <!-- CONTACT -->
 
@@ -938,27 +797,25 @@ Professional qualification in media and journalism.
 <div class="contact-box">
 
 <div class="section-title">
-
 <h2>Let's <span>Connect</span></h2>
-
 </div>
 
 <p>
 Interested in collaborating, discussing data analytics
 or exploring internship opportunities?
 
-I'd love to connect and exchange ideas.
+Feel free to contact me directly.
 </p>
 
 <div class="buttons" style="justify-content:center;">
 
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=numayakurangi123%40gmail.com"
-target="_blank"
-rel="noopener noreferrer"
+<!-- DIRECT EMAIL LINK: SENDS MESSAGES TO YOUR GMAIL ADDRESS -->
+
+<a href="mailto:numayakurangi123@gmail.com?subject=Portfolio%20Contact"
 class="btn btn-primary">
 
 <i class="fas fa-envelope"></i>
-Email Me Through Gmail
+Email Me
 
 </a>
 
@@ -984,37 +841,19 @@ GitHub
 
 </div>
 
-<div class="social-links">
+<br>
 
-<a href="https://github.com/numayakurangi123-cmd"
-target="_blank" aria-label="GitHub">
-<i class="fab fa-github"></i>
-</a>
-
-<a href="https://www.linkedin.com/"
-target="_blank" aria-label="LinkedIn">
-<i class="fab fa-linkedin"></i>
-</a>
-
-</div>
+<p>
+Email: numayakurangi123@gmail.com
+</p>
 
 </div>
 </div>
 </section>
 
-
-<!-- FOOTER -->
-
 <footer>
-
-<p>
-© 2026 Numaya Kurangi | Data Analytics & Business Intelligence Portfolio
-</p>
-
-<p>
-Designed to showcase learning, projects and professional growth.
-</p>
-
+<p>© 2026 Numaya Kurangi | Data Analytics & Business Intelligence Portfolio</p>
+<p>Designed to showcase projects, skills and professional growth.</p>
 </footer>
 
 </body>
