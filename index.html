@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A.H. Numaya Kurangi | Data Analytics Portfolio</title>
+
+<meta name="description" content="Professional portfolio of Numaya Kurangi, aspiring Data Analyst specializing in Business Analytics, Data Science and Business Intelligence.">
+
+<style>
+
+/* GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #080d19;
+    --card: #111b2d;
+    --blue: #3b82f6;
+    --cyan: #22d3ee;
+    --white: #f8fafc;
+    --muted: #9baec5;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.7;
+}
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVIGATION */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(8,13,25,0.96);
+    border-bottom: 1px solid #1e3048;
+}
+
+nav {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: var(--cyan);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--cyan);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    background:
+    radial-gradient(circle at 85% 30%, #12305a 0%, transparent 35%);
+}
+
+.hero-content {
+    max-width: 850px;
+    padding: 90px 0;
+}
+
+.badge {
+    display: inline-block;
+    padding: 7px 17px;
+    border: 1px solid #28518a;
+    border-radius: 30px;
+    color: var(--cyan);
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 75px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--cyan);
+}
+
+.hero h2 {
+    font-size: clamp(19px, 3vw, 27px);
+    color: #a7c5ee;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 720px;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 7px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.primary {
+    background: var(--blue);
+    color: white;
+}
+
+.primary:hover {
+    background: #2563eb;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+}
+
+.secondary:hover {
+    background: #132a43;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 90px 0;
+}
+
+.section-title {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.section-title span {
+    color: var(--cyan);
+}
+
+.section-subtitle {
+    color: var(--muted);
+    margin-bottom: 40px;
+}
+
+/* ABOUT */
+
+.about-box {
+    background: var(--card);
+    border: 1px solid #263a55;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.about-box p {
+    color: var(--muted);
+    margin-bottom: 17px;
+}
+
+/* EXPERIENCE */
+
+.experience-card {
+    background: var(--card);
+    border-left: 4px solid var(--blue);
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.experience-card h3 {
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.company {
+    color: var(--cyan);
+    font-weight: 600;
+}
+
+.date {
+    color: #849ab6;
+    font-size: 14px;
+    margin: 8px 0 18px;
+}
+
+.experience-card ul {
+    padding-left: 20px;
+    color: var(--muted);
+}
+
+.experience-card li {
+    margin-bottom: 9px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background: var(--card);
+    border: 1px solid #263a55;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--cyan);
+}
+
+.skill-card h3 {
+    color: var(--cyan);
+    margin-bottom: 8px;
+}
+
+.skill-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: var(--card);
+    border: 1px solid #263a55;
+    padding: 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--blue);
+}
+
+.project-number {
+    color: var(--cyan);
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.tools {
+    color: var(--cyan);
+    font-size: 13px;
+}
+
+/* EDUCATION */
+
+.education-card {
+    background: var(--card);
+    border-left: 3px solid var(--blue);
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.education-card h3 {
+    margin-bottom: 7px;
+}
+
+.education-card p {
+    color: var(--muted);
+}
+
+/* LEADERSHIP */
+
+.leadership-card {
+    background: var(--card);
+    padding: 25px;
+    border: 1px solid #263a55;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+
+.leadership-card h3 {
+    color: var(--cyan);
+}
+
+/* CONTACT */
+
+.contact-box {
+    background: linear-gradient(135deg,#102746,#111b2d);
+    border: 1px solid #28518a;
+    padding: 50px 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.contact-box p {
+    color: var(--muted);
+    margin: 15px 0 25px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #263a55;
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 750px) {
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .about-box {
+        padding: 22px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<a href="#home" class="logo">
+NUMAYA<span>.</span>
+</a>
+
+<ul class="nav-links">
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+<div class="container">
+
+<div class="hero-content">
+
+<div class="badge">
+ASPIRING DATA PROFESSIONAL
+</div>
+
+<h1>
+Hi, I'm <span>Numaya Kurangi</span>
+</h1>
+
+<h2>
+Data Analytics | Business Analytics | Data Science
+</h2>
+
+<p>
+An Applied Data Science undergraduate at General Sir John
+Kotelawala Defence University, passionate about transforming
+business data into meaningful insights through analytics,
+visualisation and intelligent solutions.
+</p>
+
+<div class="buttons">
+
+<a href="#projects" class="btn primary">
+Explore My Projects
+</a>
+
+<a href="#contact" class="btn secondary">
+Let's Connect
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+<div class="container">
+
+<h2 class="section-title">
+About <span>Me</span>
+</h2>
+
+<p class="section-subtitle">
+My academic journey and professional interests.
+</p>
+
+<div class="about-box">
+
+<p>
+I am an undergraduate pursuing a Bachelor of Science in
+Applied Data Science and Communication at General Sir
+John Kotelawala Defence University (KDU).
+</p>
+
+<p>
+I have practical industry exposure as a Data Analytics Intern
+at Elisha Clothing (Pvt.) Ltd., where I work with production
+and sales-related datasets to identify business trends and
+evaluate operational performance.
+</p>
+
+<p>
+My technical interests include Python programming, SQL,
+R programming, Microsoft Power BI, data visualisation,
+statistical analysis and machine learning.
+</p>
+
+<p>
+I am passionate about discovering patterns in data,
+developing analytical solutions and transforming complex
+business information into actionable insights.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+
+<div class="container">
+
+<h2 class="section-title">
+Professional <span>Experience</span>
+</h2>
+
+<p class="section-subtitle">
+Practical industry exposure and professional development.
+</p>
+
+<div class="experience-card">
+
+<h3>Data Analytics Intern</h3>
+
+<div class="company">
+Elisha Clothing (Pvt.) Ltd.
+</div>
+
+<div class="date">
+July 2026 – Present
+</div>
+
+<ul>
+
+<li>
+Analysing production and sales-related datasets to identify
+business trends and evaluate operational performance.
+</li>
+
+<li>
+Utilising Python and SQL for data processing, analysis
+and querying structured business data.
+</li>
+
+<li>
+Contributing to the development of interactive Power BI
+dashboards to monitor production and sales performance.
+</li>
+
+<li>
+Creating visual reports incorporating KPIs, production
+yield, plant rankings and performance comparisons.
+</li>
+
+<li>
+Applying data visualisation and business intelligence
+techniques to transform operational data into insights.
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<div class="container">
+
+<h2 class="section-title">
+Technical <span>Skills</span>
+</h2>
+
+<p class="section-subtitle">
+Tools and capabilities used in my analytical journey.
+</p>
+
+<div class="skills-grid">
+
+<div class="skill-card">
+<h3>Python</h3>
+<p>Programming and Data Analysis</p>
+</div>
+
+<div class="skill-card">
+<h3>SQL</h3>
+<p>Database Queries and Data Management</p>
+</div>
+
+<div class="skill-card">
+<h3>Power BI</h3>
+<p>Business Intelligence and Dashboards</p>
+</div>
+
+<div class="skill-card">
+<h3>R Programming</h3>
+<p>Statistical Computing and Analysis</p>
+</div>
+
+<div class="skill-card">
+<h3>Microsoft Excel</h3>
+<p>Data Analysis and Reporting</p>
+</div>
+
+<div class="skill-card">
+<h3>Machine Learning</h3>
+<p>Academic Knowledge</p>
+</div>
+
+<div class="skill-card">
+<h3>Data Visualisation</h3>
+<p>Business Reporting and Insights</p>
+</div>
+
+<div class="skill-card">
+<h3>Data Cleaning</h3>
+<p>Data Preprocessing</p>
+</div>
+
+<div class="skill-card">
+<h3>Analytical Thinking</h3>
+<p>Problem Solving and Interpretation</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<div class="container">
+
+<h2 class="section-title">
+Featured <span>Projects</span>
+</h2>
+
+<p class="section-subtitle">
+Business analytics and data-driven academic work.
+</p>
+
+<div class="projects-grid">
+
+<div class="project-card">
+
+<div class="project-number">PROJECT 01</div>
+
+<h3>
+Production & Sales Analytics
+</h3>
+
+<p>
+An industry-related analytics project involving
+production and sales datasets, operational performance
+evaluation, KPI reporting and interactive business
+intelligence dashboards.
+</p>
+
+<div class="tools">
+Python | SQL | Power BI
+</div>
+
+</div>
+
+
+<div class="project-card">
+
+<div class="project-number">PROJECT 02</div>
+
+<h3>
+Market Pricing Evaluation
+</h3>
+
+<p>
+Collaborative participation in an innovative market
+pricing evaluation project through KDU's Startup Today
+competition, exploring business-oriented problem solving.
+</p>
+
+<div class="tools">
+Business Analytics | Market Evaluation
+</div>
+
+</div>
+
+
+<div class="project-card">
+
+<div class="project-number">PROJECT 03</div>
+
+<h3>
+Data Analysis & Visualisation
+</h3>
+
+<p>
+Academic and practical analytical work involving
+data cleaning, preprocessing, statistical analysis
+and the development of meaningful visual reports.
+</p>
+
+<div class="tools">
+Python | R | Excel | Power BI
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+<div class="container">
+
+<h2 class="section-title">
+Education & <span>Qualifications</span>
+</h2>
+
+<p class="section-subtitle">
+My academic background and qualifications.
+</p>
+
+<div class="education-card">
+
+<h3>
+BSc in Applied Data Science and Communication
+</h3>
+
+<p>
+General Sir John Kotelawala Defence University (KDU)
+</p>
+
+<p>
+Undergraduate | Expected Graduation: 2028
+</p>
+
+</div>
+
+
+<div class="education-card">
+
+<h3>
+NVQ Level 4 in Information and Communication Technology
+</h3>
+
+<p>
+Vocational Training Authority (VTA)
+</p>
+
+</div>
+
+
+<div class="education-card">
+
+<h3>
+Secondary Education
+</h3>
+
+<p>
+Rathnavali Balika Vidyalaya, Gampaha
+</p>
+
+<p>
+2016 – 2023
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- LEADERSHIP -->
+
+<section id="leadership">
+
+<div class="container">
+
+<h2 class="section-title">
+Leadership & <span>Activities</span>
+</h2>
+
+<p class="section-subtitle">
+Experiences that developed my leadership and communication skills.
+</p>
+
+<div class="leadership-card">
+
+<h3>Senior Prefect</h3>
+
+<p>
+Rathnavali Balika Vidyalaya – Demonstrated leadership,
+responsibility and teamwork.
+</p>
+
+</div>
+
+<div class="leadership-card">
+
+<h3>President – School Media Unit</h3>
+
+<p>
+Developed leadership, communication and teamwork
+skills through involvement in school media activities.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="container">
+
+<div class="contact-box">
+
+<h2 class="section-title">
+Let's <span>Connect</span>
+</h2>
+
+<p>
+Interested in Data Analytics, Business Intelligence,
+Business Analytics and Data Science.
+Let's connect and explore opportunities.
+</p>
+
+<div class="contact-links">
+
+<a href="mailto:numayakurangi123@gmail.com"
+class="btn primary">
+Email Me
+</a>
+
+<a href="https://www.linkedin.com/in/numaya-kurangi"
+target="_blank"
+rel="noopener noreferrer"
+class="btn secondary">
+LinkedIn
+</a>
+
+<a href="https://github.com/numayakurangi123-cmd"
+target="_blank"
+rel="noopener noreferrer"
+class="btn secondary">
+GitHub
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 A.H. Numaya Kurangi | Professional Portfolio
+</p>
+
+<p>
+Data Analytics | Business Intelligence | Data Science
+</p>
+
+</footer>
+
+</body>
+
+</html>
